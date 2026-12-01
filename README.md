@@ -61,6 +61,10 @@ xm-platform-titles/
 
 MIT，见 [LICENSE](LICENSE)。拿去改、拿去商用都行，保留版权声明即可。
 
+## 问题与反馈
+
+[![x@planxyou](https://x.com/planxyou/photo)](https://x.com/planxyou)
+
 ## English summary
 
 A title generator for Chinese content platforms (Douyin, Xiaohongshu, Bilibili, Toutiao, WeChat Official Accounts). Unlike generic YouTube-style title tools, it assigns each title to one traffic pool — recommendation, search, or local — and ships a compliance checklist instead of "be polarizing and hyperbolic" instructions.
